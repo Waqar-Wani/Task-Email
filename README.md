@@ -32,7 +32,23 @@ The Biometric Data Sync Script is a versatile Python program designed to automat
 
 - Python 3.x
 - `schtasks.exe` utility available in the system path
-- `config.ini` file with email configuration
+
+## Configuration
+
+Create a `config.ini` file with the following structure:
+```ini
+[EMAIL]
+server = smtp.example.com
+port = 587
+username = your_email@example.com
+password = your_password
+sender = sender_email@example.com
+recipients = recipient1@example.com, recipient2@example.com
+
+[TASK]
+name = biometricdatasync
+interval_minutes = 30
+```
 
 ## Usage
 
